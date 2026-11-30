@@ -917,6 +917,315 @@
         "publicado_em": "2026-11-29T22:30:47.658Z",
         "ultimo_erro": null
       }
+    },
+    {
+      "id": "2026-11-30-reel-ocupado-o-dia-inteiro",
+      "tipo": "reel",
+      "agendado_para": "2026-11-30T19:00:00-03:00",
+      "legenda": "Você trabalhou o dia inteiro e não vendeu nada? ↓\n\nPlanilha, mensagem copiada, cobrança de retorno. Quando você vê, já são seis da tarde.\n\nNão é só com você: vendedores dizem passar 70% do tempo em tarefas que não são vender (Salesforce, State of Sales, 2024, 5.500 profissionais de vendas).\n\nO que dá pra tirar do seu dia:\n1. Atualizar planilha na mão.\n2. Copiar e colar a mesma mensagem.\n3. Lembrar sozinho de cada retorno.\n\nNo ProspectOS, o follow-up do dia sai sozinho e você fica com quem respondeu.\n\nComenta aqui: quanto do seu dia foi venda?\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#vendasb2b #prospeccao #produtividade #gestaocomercial",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-01-reel-pare-de-comecar-com-tudo-bem",
+      "tipo": "reel",
+      "agendado_para": "2026-12-01T08:00:00-03:00",
+      "legenda": "Você perde o cliente na primeira linha. ↓\n\n\"Oi, tudo bem?\" aparece na notificação, a pessoa não sabe quem é e deixa pra depois. Pra sempre.\n\nTroque a saudação por um motivo real:\n1. Algo que mudou na empresa dela (filial nova, vaga aberta, produto lançado).\n2. Uma pergunta sobre isso.\n3. Tudo cabendo na prévia da notificação.\n\nExemplo pra adaptar: \"[Nome], vi que vocês [o que mudou]. Como estão fazendo [o desafio disso]?\"\n\nSalva e testa na sua próxima abordagem.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#prospeccao #vendasb2b #abordagem #whatsappbusiness",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-01-carrossel-a-mensagem-em-3-partes",
+      "tipo": "carrossel",
+      "agendado_para": "2026-12-01T12:30:00-03:00",
+      "legenda": "A mensagem de prospecção em 3 partes.\n\nA maioria das primeiras mensagens fala da empresa de quem manda. A que é respondida fala do cliente:\n1. O motivo: por que você chamou agora (vaga aberta, unidade nova, produto lançado).\n2. O problema: o que isso costuma trazer pra ele.\n3. A pergunta: fácil de responder, sem pedir reunião.\n\nNo carrossel, um exemplo pra contabilidade, indústria e clínicas.\n\nSalva pra escrever a próxima.\n\n#prospeccao #vendasb2b #abordagem #copywriting",
+      "midias": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-01-reel-mandou-tudo-de-uma-vez",
+      "tipo": "reel",
+      "agendado_para": "2026-12-01T20:00:00-03:00",
+      "legenda": "Você mandou pra 500 de uma vez e o número caiu? ↓\n\nQuem recebe mensagem de um desconhecido bloqueia ou denuncia. E isso pesa contra o seu número.\n\n3 regras antes de enviar:\n1. Só pra quem tem motivo pra ouvir de você (interesse real ou relação com o seu serviço).\n2. Um limite por dia: aos poucos, nunca tudo de uma vez.\n3. A mais importante: deixe sair quem pedir, e não mande de novo.\n\nSalva antes do próximo envio.\n\nNarração com voz de IA. Telas com dados de demonstração.\n\n#whatsappbusiness #prospeccao #vendasb2b #disparos",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-02-carrossel-sua-cadencia-esta-pronta",
+      "tipo": "carrossel",
+      "agendado_para": "2026-12-02T07:30:00-03:00",
+      "legenda": "Sua cadência está pronta pra rodar?\n\n7 itens pra conferir antes de ligar:\n1. Lista com um motivo pra cada empresa.\n2. Quem decide, com nome e cargo.\n3. Quantos contatos e em que dias.\n4. O canal de cada etapa.\n5. Cada mensagem traz algo novo.\n6. A cadência para quando o lead responde.\n7. Saída fácil pra quem pedir.\n\nQuantos contatos? Na análise da Hunter, 3 mensagens em vez de 1 mais que dobraram as respostas (6,8% contra 3,3%), e sequências com 4 ou mais follow-ups perderam força. Fonte: Hunter, State of Email Outreach 2026, 31 milhões de e-mails.\n\nSalva pra conferir a sua.\n\n#followup #cadencia #prospeccao #vendasb2b",
+      "midias": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-02-reel-uma-pessoa-so-da-empresa",
+      "tipo": "reel",
+      "agendado_para": "2026-12-02T12:00:00-03:00",
+      "legenda": "Você fechou tudo com uma pessoa só. E ela saiu da empresa. ↓\n\nQuando a venda depende de um contato só, umas férias ou uma troca de cargo bastam pra proposta ficar sem dono.\n\nFaça assim, em cada empresa:\n1. Quem te atendeu: o contato de hoje.\n2. Quem usa: quem sente o problema todo dia.\n3. Quem assina: quem decide o orçamento.\n\nTrês nomes, não um. E cada um com o seu motivo pra conversar.\n\nManda pra quem vende pra uma pessoa só.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#vendasb2b #prospeccao #decisor #gestaocomercial",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-02-reel-voce-cobra-venda-e-esquece-o-contato",
+      "tipo": "reel",
+      "agendado_para": "2026-12-02T19:30:00-03:00",
+      "legenda": "Você cobra a venda no fim do mês. Aí já é tarde. ↓\n\nVenda é o último número a aparecer. Antes dela vêm os contatos, as respostas e as reuniões.\n\nDê duas metas pra equipe:\n1. Resultado: vendas no mês.\n2. Atividade: contatos por semana (o número é seu; 50 é só um exemplo).\n\nSe os contatos caem na terça, você corrige na terça, e não no dia 30.\n\nSalva pra próxima reunião de equipe.\n\nNarração com voz de IA. Telas com dados de demonstração.\n\n#gestaocomercial #indicadoresdevendas #vendasb2b #metas",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-03-reel-sua-planilha-nao-avisa",
+      "tipo": "reel",
+      "agendado_para": "2026-12-03T09:00:00-03:00",
+      "legenda": "Sua planilha tá te fazendo perder venda. ↓\n\nEla guarda o nome do cliente. Mas não avisa:\n1. Que o retorno venceu ontem.\n2. Que três clientes estão sem próximo passo.\n3. Que alguém respondeu e ninguém viu.\n\nVocê só descobre quando abre. E se lembrar de abrir.\n\nO que resolve: começar o dia pelo que está atrasado, e não pela lista inteira.\n\nManda pra quem ainda vende na planilha.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#vendasb2b #gestaocomercial #followup #crm",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-03-reel-o-canal-que-seu-cliente-responde",
+      "tipo": "reel",
+      "agendado_para": "2026-12-03T13:00:00-03:00",
+      "legenda": "Você manda tudo no canal que você gosta. Mas o seu cliente lê em outro. ↓\n\nNos números de demonstração do vídeo:\n1. E-mail: 13 de cada 100 responderam.\n2. LinkedIn: 17 de cada 100.\n3. WhatsApp: 36 de cada 100.\n\nNa sua base pode ser outro canal. Por isso a escolha vem da taxa de resposta, e não da preferência de quem manda.\n\nQuer ver qual canal o seu cliente responde? A gente mostra com a sua base. Link na bio.\n\nNarração com voz de IA. Tela e números com dados de demonstração.\n\n#prospeccao #vendasb2b #multicanal #indicadoresdevendas",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-03-carrossel-antes-e-depois-da-mensagem",
+      "tipo": "carrossel",
+      "agendado_para": "2026-12-03T18:30:00-03:00",
+      "legenda": "3 mensagens de prospecção, antes e depois.\n\n1. Primeiro contato. Antes: \"Gostaria de apresentar nossos serviços.\" Depois: \"[Nome], vi que vocês abriram uma filial em [cidade]. Como estão fazendo [o desafio disso]?\"\n2. Follow-up. Antes: \"Conseguiu ver a proposta?\" Depois: \"[Nome], fiz um resumo de 1 página da proposta pra você levar à diretoria. Te mando?\"\n3. Pedido de conversa. Antes: \"Podemos marcar 1 hora?\" Depois: \"[Nome], 10 minutos pra uma ideia sobre [o problema dele]? Quinta ou sexta?\"\n\nAs 3 trocas: de você pra ele, de longa pra curta, de pedido grande pra pergunta fácil.\n\nSalva pra reescrever as suas.\n\n#prospeccao #vendasb2b #abordagem #followup",
+      "midias": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-04-reel-dezembro-nao-e-mes-morto",
+      "tipo": "reel",
+      "agendado_para": "2026-12-04T08:30:00-03:00",
+      "legenda": "Você vai parar de prospectar em dezembro? ↓\n\nMuita empresa planeja o ano que vem agora. Quem chama só em janeiro pode encontrar tudo decidido.\n\nO que fazer:\n1. Mande uma mensagem curta: \"[Nome], vocês já estão planejando 2027? Tenho uma ideia pra entrar na conversa.\"\n2. Se a resposta for \"só em janeiro\", marque a data na hora.\n3. O mais importante: deixe o retorno agendado, pra janeiro não começar do zero.\n\nSalva e manda hoje.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#prospeccao #vendasb2b #planejamento #followup",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-04-carrossel-antes-de-enviar-em-volume",
+      "tipo": "carrossel",
+      "agendado_para": "2026-12-04T12:00:00-03:00",
+      "legenda": "6 cuidados antes de enviar em volume.\n\nQuem recebe mensagem de um desconhecido bloqueia ou denuncia, e isso pesa contra o seu número.\n\nA lista:\n1. Só quem tem motivo pra ouvir de você.\n2. E-mails conferidos antes de enviar.\n3. Nada de lista comprada.\n\nO envio:\n4. Limite por dia, aos poucos.\n5. Mensagem pessoal, não panfleto.\n6. Saída fácil: quem pede pra sair, sai, e não recebe de novo.\n\nSalva antes do próximo envio.\n\n#whatsappbusiness #emailmarketing #prospeccao #vendasb2b",
+      "midias": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-04-reel-o-resumo-que-chega-sexta",
+      "tipo": "reel",
+      "agendado_para": "2026-12-04T19:00:00-03:00",
+      "legenda": "Você passa a sexta montando relatório? ↓\n\nNo ProspectOS, o resumo da semana chega sozinho no seu e-mail, toda sexta:\n1. Quantos e-mails saíram.\n2. Quem respondeu, com nome e empresa.\n3. O que a automação pausou, porque o comercial já tinha falado com a pessoa.\n\nVocê lê em dois minutos e já sabe como começar a segunda.\n\nQuer receber o seu? Link na bio.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#gestaocomercial #vendasb2b #relatorio #prospeccao",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-05-carrossel-mensagens-de-fim-de-ano",
+      "tipo": "carrossel",
+      "agendado_para": "2026-12-05T09:30:00-03:00",
+      "legenda": "4 mensagens de fim de ano que não parecem spam.\n\nA mensagem igual pra todo mundo, com promoção no meio, vai direto pro \"depois eu vejo\". A que é lida fala de uma pessoa, com um motivo, e sem venda.\n\n1. Cliente: \"[Nome], obrigado por confiar na gente este ano. Foi bom trabalhar com vocês no [projeto]. Boas festas pra você e pra equipe!\"\n2. Lead que sumiu: \"[Nome], passando só pra desejar boas festas. Se em 2027 o [problema] voltar à pauta, estou por aqui.\"\n3. Lead quente: \"[Nome], boas festas! Anotei de te procurar em [dia de janeiro] pra gente retomar o [assunto]. Combinado?\"\n4. Quem te indicou: \"[Nome], obrigado pelas indicações este ano. Fez diferença pra gente. Boas festas!\"\n\nSalva pra mandar em dezembro.\n\n#vendasb2b #relacionamento #followup #prospeccao",
+      "midias": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-05-reel-quanto-custa-um-lead-esquecido",
+      "tipo": "reel",
+      "agendado_para": "2026-12-05T13:00:00-03:00",
+      "legenda": "Quanto custa esquecer um cliente? ↓\n\nFaz a conta com números de exemplo (troque pelos seus):\n1. 1 lead esquecido por semana = 4 no mês.\n2. Se 1 em cada 4 ia fechar = 1 venda perdida por mês.\n3. Com ticket de R$ 5 mil = R$ 60 mil por ano.\n\nA sua conta: esquecidos por mês × chance de fechar × ticket × 12.\n\nPor isso, no ProspectOS, o vendedor recebe um aviso no WhatsApp na hora que o cliente responde.\n\nSalva e faz a sua conta.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#vendasb2b #followup #gestaocomercial #prospeccao",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-05-reel-antes-de-planejar-2027",
+      "tipo": "reel",
+      "agendado_para": "2026-12-05T20:00:00-03:00",
+      "legenda": "Você vai planejar 2027 no chute? ↓\n\nAntes, olhe 3 números deste ano:\n1. Quantos contatos viraram resposta.\n2. Quantas respostas viraram reunião.\n3. O que mais muda o plano: quando a prospecção parou. É ali que começa a queda da venda.\n\nCom isso você sabe onde mexer: na lista, na mensagem ou na constância.\n\nSalva pra fazer no fim de semana.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#gestaocomercial #indicadoresdevendas #planejamento #vendasb2b",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-06-reel-a-cadencia-nao-tira-ferias",
+      "tipo": "reel",
+      "agendado_para": "2026-12-06T08:30:00-03:00",
+      "legenda": "Você sai de férias e seus clientes ficam sem ninguém? ↓\n\nDuas semanas sem follow-up e quem estava quente esfria.\n\nNo ProspectOS, a cadência continua:\n1. O 2º e o 3º follow-up saem sozinhos, só em dia útil.\n2. Se alguém responde, a cadência para sozinha.\n3. Você recebe o aviso no WhatsApp e decide se responde agora ou na volta.\n\nQuer deixar a sua rodando? Link na bio.\n\nNarração com voz de IA. Telas com dados de demonstração.\n\n#followup #vendasb2b #automacao #prospeccao",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-06-carrossel-plano-de-janeiro-em-4-semanas",
+      "tipo": "carrossel",
+      "agendado_para": "2026-12-06T12:30:00-03:00",
+      "legenda": "Prospecção de janeiro em 4 semanas.\n\nQuem para em dezembro volta em janeiro sem lista, sem mensagem e sem retorno marcado. Monte agora, rode em janeiro:\n\nSemana 1, a lista: 1 ou 2 nichos, um motivo pra chamar cada empresa e o nome de quem decide.\nSemana 2, a mensagem: motivo, problema e pergunta, em duas versões pra testar.\nSemana 3, a cadência: 3 ou 4 contatos em dias úteis, cada um com algo novo, e o retorno de quem pediu \"só em janeiro\" já marcado.\nSemana 4, os números: contatos, respostas e reuniões. Qual nicho e qual versão responderam mais?\n\nSalva pra montar o seu.\n\n#prospeccao #planejamento #vendasb2b #gestaocomercial",
+      "midias": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-06-reel-a-mensagem-de-despedida",
+      "tipo": "reel",
+      "agendado_para": "2026-12-06T19:00:00-03:00",
+      "legenda": "Você insiste há dois meses e nada? ↓\n\nInsistir mais não ajuda: na análise da Hunter, sequências com 4 ou mais follow-ups perdem força (State of Email Outreach 2026, 31 milhões de e-mails).\n\nManda a despedida:\n\"[Nome], vou parar de te procurar sobre isso. Se um dia fizer sentido, é só me chamar.\"\n\nPor que funciona:\n1. Sem cobrança.\n2. Dar a saída tira a pressão, e às vezes é aí que a pessoa responde.\n3. Se não responder, você fecha com educação e libera a agenda.\n\nSalva e manda pro lead que sumiu.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#followup #vendasb2b #prospeccao #whatsappbusiness",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
