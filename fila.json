@@ -1532,6 +1532,21 @@
         "status": "pendente",
         "tentativas": 0
       }
+    },
+    {
+      "id": "2026-12-12-reel-a-hora-perfeita",
+      "tipo": "reel",
+      "agendado_para": "2026-12-12T12:30:00-03:00",
+      "legenda": "Esperando a hora perfeita pra chamar? ↓\n\nSegunda é corrida, sexta já é tarde, e o cliente esfria enquanto você escolhe.\n\nTroque por 3 combinados:\n1. Um horário fixo na agenda, como se fosse reunião.\n2. A lista pronta na véspera.\n3. O que mais segura a rotina: contar quantos você mandou, não como foi o dia.\n\nSalva e marca o seu horário.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#prospeccao #followup #vendasb2b #produtividade",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
