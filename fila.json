@@ -1366,6 +1366,25 @@
         "status": "pendente",
         "tentativas": 0
       }
+    },
+    {
+      "id": "2026-12-09-carrossel-a-meta-de-2027-de-tras-pra-frente",
+      "tipo": "carrossel",
+      "agendado_para": "2026-12-09T09:00:00-03:00",
+      "legenda": "A meta de 2027, de trás pra frente.\n\nCom números de exemplo (troque pelos seus):\nMeta: 4 vendas por mês.\n1. 1 em cada 4 propostas fecha: 16 propostas.\n2. Metade das reuniões vira proposta: 32 reuniões.\n3. 1 em cada 10 contatos vira reunião: 320 contatos no mês, uns 80 por semana.\n\nNão cabe na semana? Melhore uma das taxas, não só o volume. E meça as três todo mês.\n\nSalva pra fazer a sua.\n\n#gestaocomercial #indicadoresdevendas #planejamento #vendasb2b",
+      "midias": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
