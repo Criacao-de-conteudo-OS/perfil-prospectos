@@ -1592,6 +1592,25 @@
         "status": "pendente",
         "tentativas": 0
       }
+    },
+    {
+      "id": "2026-12-13-carrossel-segunda-de-manha-em-4-telas",
+      "tipo": "carrossel",
+      "agendado_para": "2026-12-13T19:00:00-03:00",
+      "legenda": "Segunda de manhã em 4 telas, pra saber quem chamar primeiro.\n\n1. O que ficou atrasado.\n2. Quem respondeu.\n3. Em que etapa cada cliente está.\n4. De onde está vindo resposta.\n\nE a ordem: quem respondeu, o retorno vencido, quem está sem próximo passo e só depois os contatos novos.\n\nQuer ver isso com a sua base? Link na bio.\n\nTelas com dados de demonstração.\n\n#gestaocomercial #vendasb2b #pipeline #prospeccao",
+      "midias": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
