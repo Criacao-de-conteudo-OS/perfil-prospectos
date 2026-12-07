@@ -1430,6 +1430,21 @@
         "status": "pendente",
         "tentativas": 0
       }
+    },
+    {
+      "id": "2026-12-10-reel-onde-esta-cada-cliente",
+      "tipo": "reel",
+      "agendado_para": "2026-12-10T12:00:00-03:00",
+      "legenda": "Você já esqueceu um cliente no caminho? ↓\n\nUm pediu proposta, outro pediu retorno, outro respondeu ontem. Na cabeça, tudo se mistura.\n\nNo ProspectOS, cada cliente fica numa coluna:\n1. Primeiro contato.\n2. Cada follow-up.\n3. Quem respondeu: a coluna mais importante, porque ali tem gente esperando você.\n\nQuer ver com a sua base? Link na bio.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#pipeline #vendasb2b #gestaocomercial #crm",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
