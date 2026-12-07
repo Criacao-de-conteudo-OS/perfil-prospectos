@@ -1547,6 +1547,21 @@
         "status": "pendente",
         "tentativas": 0
       }
+    },
+    {
+      "id": "2026-12-12-reel-o-nome-errado",
+      "tipo": "reel",
+      "agendado_para": "2026-12-12T20:30:00-03:00",
+      "legenda": "Já mandou mensagem com o nome errado? ↓\n\nOu pior: com o [NOME] aparecendo. A pessoa percebe na hora que é disparo.\n\nAntes de enviar, confira:\n1. O nome: preenchido e certo.\n2. A empresa: a certa pra essa pessoa.\n3. O que mais muda a resposta: o motivo.\n\nNo ProspectOS, o modo de ensaio simula o envio sem mandar nada, pra você ver antes.\n\nQuer ver na sua lista? Link na bio.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#prospeccao #vendasb2b #automacaodevendas #emailmarketingb2b",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
