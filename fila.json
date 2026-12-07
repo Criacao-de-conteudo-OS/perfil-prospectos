@@ -1445,6 +1445,25 @@
         "status": "pendente",
         "tentativas": 0
       }
+    },
+    {
+      "id": "2026-12-10-carrossel-linkedin-sem-parecer-vendedor",
+      "tipo": "carrossel",
+      "agendado_para": "2026-12-10T18:30:00-03:00",
+      "legenda": "LinkedIn sem parecer vendedor.\n\n1. Antes de convidar: olhe o cargo, o que a empresa anunciou e o que a pessoa publicou.\n2. O convite, sem venda: \"[Nome], vi seu post sobre [assunto]. Trabalho com [nicho] e quero acompanhar o que você publica.\"\n3. Depois que aceitar: \"Obrigado por aceitar, [Nome]. Como vocês lidam hoje com [problema do nicho]?\"\n4. Se responder: ouça primeiro e só então proponha 10 minutos. Sem resposta, volte com algo útil.\n\nSalva pra usar no próximo convite.\n\n#linkedin #prospeccao #vendasb2b #socialselling",
+      "midias": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
