@@ -1332,6 +1332,25 @@
         "status": "pendente",
         "tentativas": 0
       }
+    },
+    {
+      "id": "2026-12-08-carrossel-um-follow-up-para-cada-etapa",
+      "tipo": "carrossel",
+      "agendado_para": "2026-12-08T12:30:00-03:00",
+      "legenda": "Um follow-up para cada etapa.\n\n1. Depois do 1º contato: \"[Nome], empresas de [nicho] costumam travar em [ponto]. Aí também acontece?\"\n2. Depois da reunião: \"[Nome], resumindo: [ponto 1], [ponto 2] e [próximo passo]. Faltou algo?\"\n3. Depois da proposta: \"[Nome], alguma parte da proposta ficou em dúvida? Explico em 10 minutos.\"\n4. Esfriou: \"[Nome], faz sentido seguirmos agora ou prefere que eu volte em [mês]?\"\n\nEm toda etapa: um motivo novo, uma pergunta só e texto curto.\n\nSalva pra usar na próxima.\n\n#followup #vendasb2b #prospeccao #gestaocomercial",
+      "midias": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
