@@ -1400,6 +1400,21 @@
         "status": "pendente",
         "tentativas": 0
       }
+    },
+    {
+      "id": "2026-12-09-reel-facilite-o-nao",
+      "tipo": "reel",
+      "agendado_para": "2026-12-09T20:00:00-03:00",
+      "legenda": "Seu cliente quer sair. Você deixa? ↓\n\nSe a mensagem não mostra como sair, sobram dois botões pra ele: bloquear ou denunciar. E denúncia pesa no seu número.\n\nColoque uma linha no fim:\n\"Se não quiser mais receber, é só me avisar.\"\n\nDepois:\n1. Quem avisou sai da lista na hora.\n2. Não volta em outra campanha.\n3. E manda mensagem só pra quem tem motivo pra receber.\n\nSalva e põe na sua mensagem.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#whatsappbusiness #prospeccao #vendasb2b #emailmarketingb2b",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
