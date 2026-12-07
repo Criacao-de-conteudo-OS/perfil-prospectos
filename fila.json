@@ -1415,6 +1415,21 @@
         "status": "pendente",
         "tentativas": 0
       }
+    },
+    {
+      "id": "2026-12-10-reel-falta-uma-mensagem",
+      "tipo": "reel",
+      "agendado_para": "2026-12-10T08:00:00-03:00",
+      "legenda": "Mandou uma vez e desistiu? ↓\n\nEsse silêncio ainda não é um não. Num estudo com 12 milhões de e-mails, um único follow-up a mais aumentou as respostas em 65,8% (Backlinko, 2019).\n\nO segundo contato que ajuda:\n1. Não pergunta \"viu minha mensagem?\".\n2. Leva algo novo: um exemplo parecido com o caso da pessoa.\n3. Termina com uma pergunta fácil de responder.\n\nSalva e manda o segundo.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#followup #vendasb2b #prospeccao #emailmarketingb2b",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
