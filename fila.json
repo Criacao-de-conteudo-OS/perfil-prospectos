@@ -1577,6 +1577,21 @@
         "status": "pendente",
         "tentativas": 0
       }
+    },
+    {
+      "id": "2026-12-13-reel-vou-ver-com-meu-socio",
+      "tipo": "reel",
+      "agendado_para": "2026-12-13T13:00:00-03:00",
+      "legenda": "O cliente disse \"vou ver com meu sócio\"? ↓\n\nAgora quem vende por você é ele, de memória. E o sócio não ouviu nada.\n\nFaça 3 coisas:\n1. Mande um resumo de 1 página: o problema, o que muda e o valor.\n2. Ofereça 15 minutos com os dois juntos.\n3. A que não pode faltar: saia da conversa com o dia do retorno marcado.\n\nMensagem pronta: \"Pra facilitar com o seu sócio, segue o resumo. Falamos os três na quinta, 15 minutos?\"\n\nSalva pra quando ouvir isso.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#followup #vendasb2b #negociacao #prospeccao",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
