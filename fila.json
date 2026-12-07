@@ -1498,6 +1498,21 @@
         "status": "pendente",
         "tentativas": 0
       }
+    },
+    {
+      "id": "2026-12-11-reel-de-onde-veio-sua-venda",
+      "tipo": "reel",
+      "agendado_para": "2026-12-11T19:30:00-03:00",
+      "legenda": "Você sabe de onde veio a sua venda? ↓\n\nSe não sabe, em janeiro você repete tudo, até o que não deu em nada.\n\nPegue as vendas do ano e anote em cada uma:\n1. O nicho do cliente.\n2. O canal: e-mail, WhatsApp, LinkedIn ou indicação.\n3. O que mais surpreende: em qual contato a pessoa respondeu.\n\nO que aparecer mais vira prioridade de janeiro.\n\nSalva e faz antes das férias.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#indicadoresdevendas #gestaocomercial #vendasb2b #prospeccao",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
