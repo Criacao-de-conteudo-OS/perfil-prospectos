@@ -1302,6 +1302,21 @@
         "publicado_em": "2026-12-06T22:01:09.605Z",
         "ultimo_erro": null
       }
+    },
+    {
+      "id": "2026-12-07-reel-ninguem-respondeu",
+      "tipo": "reel",
+      "agendado_para": "2026-12-07T21:15:00-03:00",
+      "legenda": "Mandou e ninguém respondeu? ↓\n\nAntes de culpar a mensagem, olhe a média: em e-mails de prospecção de vendas, cerca de 3 em cada 100 respondem (Hunter, State of Email Outreach 2026, 31 milhões de e-mails). Mandou 50? Uma ou duas respostas já é o normal.\n\n3 ajustes pra passar da média:\n1. Lista certa: quem tem o problema.\n2. Um motivo por empresa: por que ela, por que agora.\n3. O que mais muda: testar duas versões e ficar com a que responde.\n\nSalva antes de desistir.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#prospeccao #vendasb2b #emailmarketingb2b #indicadoresdevendas",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
