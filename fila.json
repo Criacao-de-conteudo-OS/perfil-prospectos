@@ -1562,6 +1562,21 @@
         "status": "pendente",
         "tentativas": 0
       }
+    },
+    {
+      "id": "2026-12-13-reel-ta-quase-fechando",
+      "tipo": "reel",
+      "agendado_para": "2026-12-13T09:00:00-03:00",
+      "legenda": "Você ainda acredita no \"tá quase fechando\"? ↓\n\nFaça 3 perguntas sobre cada venda da previsão:\n1. O cliente respondeu nos últimos 15 dias?\n2. Existe uma próxima conversa marcada, com dia e hora?\n3. A que derruba tudo: quem decide já participou?\n\nDois \"não\"? Tire da previsão e trate como retomada.\n\nManda pra quem faz a previsão de vendas aí.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#gestaocomercial #vendasb2b #pipeline #indicadoresdevendas",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
