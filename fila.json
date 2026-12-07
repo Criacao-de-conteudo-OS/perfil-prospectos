@@ -1385,6 +1385,21 @@
         "status": "pendente",
         "tentativas": 0
       }
+    },
+    {
+      "id": "2026-12-09-reel-quantas-reunioes",
+      "tipo": "reel",
+      "agendado_para": "2026-12-09T13:00:00-03:00",
+      "legenda": "Quantas reuniões saíram essa semana? ↓\n\nSe a resposta é \"algumas\", falta número. Toda sexta, olhe 3:\n1. Quantos contatos foram feitos (o esforço).\n2. Quantas respostas voltaram (a mensagem).\n3. O que decide a venda: quantas reuniões foram marcadas.\n\nCaiu um deles? Dá pra arrumar já na segunda, e não só no fim do mês.\n\nManda pra quem cuida do comercial aí.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#gestaocomercial #indicadoresdevendas #vendasb2b #prospeccao",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
