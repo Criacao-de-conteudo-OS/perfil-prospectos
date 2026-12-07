@@ -1351,6 +1351,21 @@
         "status": "pendente",
         "tentativas": 0
       }
+    },
+    {
+      "id": "2026-12-08-reel-comprou-e-voce-sumiu",
+      "tipo": "reel",
+      "agendado_para": "2026-12-08T19:00:00-03:00",
+      "legenda": "Seu cliente comprou e você sumiu? ↓\n\nÉ assim que o concorrente entra. Marque 3 contatos depois da venda:\n1. Depois da entrega: \"Chegou tudo certo?\"\n2. Em 30 dias: \"O que dá pra melhorar?\"\n3. O mais valioso, antes de renovar: \"O que mudou aí?\"\n\nSem vender nada, só ouvindo. A próxima venda costuma começar nessa conversa.\n\nSalva pra não sumir de ninguém.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#posvenda #vendasb2b #followup #gestaocomercial",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
