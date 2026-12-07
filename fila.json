@@ -1513,6 +1513,25 @@
         "status": "pendente",
         "tentativas": 0
       }
+    },
+    {
+      "id": "2026-12-12-carrossel-recebeu-resposta-automatica",
+      "tipo": "carrossel",
+      "agendado_para": "2026-12-12T08:30:00-03:00",
+      "legenda": "\"Estou de férias.\" E agora?\n\n1. Anote a data de volta e marque o contato pra 2 ou 3 dias úteis depois.\n2. Pause a sequência de envios enquanto a pessoa está fora.\n3. Se for urgente e houver alguém cobrindo, fale com essa pessoa citando o contexto.\n4. Na volta: \"[Nome], esperei você voltar pra não me perder na caixa cheia. Ainda faz sentido ver [assunto]?\"\n\nSalva pras férias.\n\n#prospeccao #followup #vendasb2b #emailmarketingb2b",
+      "midias": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
