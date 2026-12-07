@@ -1464,6 +1464,21 @@
         "status": "pendente",
         "tentativas": 0
       }
+    },
+    {
+      "id": "2026-12-11-reel-quem-voce-procura-ja-saiu",
+      "tipo": "reel",
+      "agendado_para": "2026-12-11T09:30:00-03:00",
+      "legenda": "Você pode estar escrevendo pra quem já saiu. ↓\n\nAntes de janeiro, confira 3 coisas em cada contato:\n1. A pessoa ainda trabalha lá?\n2. O e-mail volta com erro? Tire da lista, porque insistir atrapalha a entrega dos próximos.\n3. O que mais muda a venda: quem decide hoje?\n\nUma ligação na recepção ou uma olhada no LinkedIn resolve.\n\nSalva pra revisar a sua lista.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#prospeccao #vendasb2b #geracaodeleads #gestaocomercial",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
