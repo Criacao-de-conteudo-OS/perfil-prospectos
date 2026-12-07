@@ -1317,6 +1317,21 @@
         "status": "pendente",
         "tentativas": 0
       }
+    },
+    {
+      "id": "2026-12-08-reel-a-empresa-errada",
+      "tipo": "reel",
+      "agendado_para": "2026-12-08T07:30:00-03:00",
+      "legenda": "Você pode estar vendendo pra empresa errada. ↓\n\nAntes de escrever, passe cada empresa em 3 filtros:\n1. Ela tem o problema que você resolve?\n2. Ela tem como pagar?\n3. O que mais decide: existe um motivo pra falar com ela agora?\n\nFaltou um dos três? Fica de fora da lista por enquanto. Lista menor, resposta melhor.\n\nSalva pra montar a sua.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#prospeccao #vendasb2b #geracaodeleads #gestaocomercial",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
