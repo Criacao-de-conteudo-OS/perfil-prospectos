@@ -1479,6 +1479,25 @@
         "status": "pendente",
         "tentativas": 0
       }
+    },
+    {
+      "id": "2026-12-11-carrossel-quando-o-cliente-diz-ta-caro",
+      "tipo": "carrossel",
+      "agendado_para": "2026-12-11T13:30:00-03:00",
+      "legenda": "O cliente disse \"tá caro\". E agora?\n\nAntes de dar desconto:\n1. \"Entendo, [Nome]. Caro comparado com o quê?\"\n2. \"Hoje [o problema] custa quanto pra vocês por mês? Vamos pôr isso do lado do preço.\"\n3. \"Se o orçamento é [valor], dá pra começar só com [parte principal] e crescer depois.\"\n4. \"Sem problema. Posso te procurar em [mês] pra rever, quando o orçamento virar?\"\n\nPreço se conversa. Desconto vem por último.\n\nSalva pra próxima negociação.\n\n#negociacao #vendasb2b #followup #gestaocomercial",
+      "midias": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
