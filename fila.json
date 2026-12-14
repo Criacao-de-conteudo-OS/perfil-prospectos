@@ -1687,6 +1687,349 @@
         "publicado_em": "2026-12-13T22:00:52.445Z",
         "ultimo_erro": null
       }
+    },
+    {
+      "id": "2026-12-14-reel-cliente-parado-ha-um-ano",
+      "tipo": "reel",
+      "agendado_para": "2026-12-14T10:15:00-03:00",
+      "legenda": "Você esqueceu quem já comprou? ↓\n\nAntes de caçar gente nova, abra a lista de quem parou de comprar. E não chegue vendendo:\n1. Pergunte como ficou o que foi comprado.\n2. Conte o que mudou por aí.\n3. O que mais abre conversa: cite o pedido dele.\n\nSalva e chama três clientes esta semana.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#posvenda #vendasb2b #followup #gestaocomercial",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-14-carrossel-4-numeros-do-ano-para-decidir-janeiro",
+      "tipo": "carrossel",
+      "agendado_para": "2026-12-14T13:45:00-03:00",
+      "legenda": "4 números de 2026 pra decidir janeiro ↓\n\n1. Quantos dias leva uma venda, do primeiro contato ao sim.\n2. Quanto vale uma venda, em média.\n3. O canal em que mais responderam.\n4. A etapa em que os clientes mais param.\n\nSalva e faz antes do recesso.\n\n#indicadoresdevendas #gestaocomercial #vendasb2b #planejamento",
+      "midias": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-14-reel-whatsapp-pessoal-ou-da-empresa",
+      "tipo": "reel",
+      "agendado_para": "2026-12-14T19:15:00-03:00",
+      "legenda": "Você vende pelo WhatsApp pessoal? ↓\n\nParece prático, até o dia em que:\n1. O celular some, e a conversa some junto.\n2. O vendedor sai, e o cliente pode ir também.\n3. Ninguém vê o que ficou sem resposta.\n\nO caminho: um número da empresa e cada contato registrado num lugar que o time enxerga.\n\nManda pra quem cuida do comercial.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#whatsappbusiness #gestaocomercial #vendasb2b #crm",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-15-reel-janeiro-sem-lista",
+      "tipo": "reel",
+      "agendado_para": "2026-12-15T07:30:00-03:00",
+      "legenda": "Vai começar janeiro sem lista? ↓\n\nMonte agora, com 4 colunas:\n1. Empresa: a que tem o problema que você resolve.\n2. Quem decide: nome e cargo.\n3. Por onde falar: e-mail, WhatsApp ou LinkedIn.\n4. A que mais faz falta: o motivo pra chamar.\n\nSalva e monta antes do recesso.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#prospeccao #vendasb2b #planejamentocomercial #leads",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-15-reel-quanto-demora-sua-venda",
+      "tipo": "reel",
+      "agendado_para": "2026-12-15T12:00:00-03:00",
+      "legenda": "Quanto tempo demora a sua venda? ↓\n\nPegue 5 vendas e anote em cada uma:\n1. O dia do primeiro contato.\n2. O dia do sim.\n3. O que mais importa: a média de dias entre os dois.\n\nSe a média for de seis semanas (exemplo), quem você não chama agora não compra em janeiro.\n\nSalva e faz essa conta hoje.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#indicadoresdevendas #gestaocomercial #vendasb2b #pipeline",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-15-carrossel-6-coisas-para-fechar-antes-do-recesso",
+      "tipo": "carrossel",
+      "agendado_para": "2026-12-15T18:30:00-03:00",
+      "legenda": "Antes do recesso, feche estas 6 ↓\n\n1. Toda proposta com data da próxima conversa.\n2. Saber quem ainda precisa aprovar.\n3. Responder quem respondeu e ficou sem retorno.\n4. Anotar quem pediu pra falar em janeiro.\n5. Aviso de recesso com a data de volta.\n6. Alguém pra responder o que for urgente.\n\nSalva e confere antes de sair.\n\n#followup #vendasb2b #gestaocomercial #cadencia",
+      "midias": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-16-carrossel-o-cliente-disse-vou-pensar",
+      "tipo": "carrossel",
+      "agendado_para": "2026-12-16T09:00:00-03:00",
+      "legenda": "O cliente disse “vou pensar”. E agora?\n\n1. Pergunte o que ainda está pesando.\n2. Descubra quem mais decide e mande um resumo de uma página.\n3. Combine o dia do retorno.\n4. Deixe fácil dizer não.\n\nSalva pra próxima proposta.\n\n#followup #vendasb2b #negociacao #gestaocomercial",
+      "midias": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-16-reel-o-cliente-do-colega",
+      "tipo": "reel",
+      "agendado_para": "2026-12-16T12:30:00-03:00",
+      "legenda": "Já ligou pro cliente do colega? ↓\n\n“Mas vocês já me ligaram ontem.” Acontece quando cada vendedor tem a sua lista.\n\nTodo cliente precisa de:\n1. Um responsável.\n2. Um próximo passo com data.\n3. O que mais evita confusão: o histórico à vista de todos.\n\nQuer ver na sua equipe? Link na bio.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#gestaocomercial #vendasb2b #crm #equipedevendas",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-16-reel-sozinho-na-reuniao",
+      "tipo": "reel",
+      "agendado_para": "2026-12-16T20:00:00-03:00",
+      "legenda": "Já ficou sozinho numa reunião marcada? ↓\n\nConfirme na véspera, em uma mensagem:\n“[Nome], confirmado amanhã às [hora] pra falarmos de [assunto]? Se apertar, pode ser [outro horário].”\n\n1. O horário.\n2. O assunto em uma linha.\n3. O que mais ajuda: outra opção de horário.\n\nSalva pra sua próxima reunião.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#followup #vendasb2b #reuniaocomercial #prevendas",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-17-reel-copie-seu-melhor-cliente",
+      "tipo": "reel",
+      "agendado_para": "2026-12-17T08:30:00-03:00",
+      "legenda": "Quer mais cliente bom? Comece pelo melhor que você já tem. ↓\n\nResponda sobre ele:\n1. Qual o setor?\n2. Qual o tamanho?\n3. Quem aprovou a compra?\n4. O que mais ajuda: qual problema fez comprar?\n\nDepois procure 20 empresas com a mesma cara.\n\nSalva e faz antes de janeiro.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#prospeccao #vendasb2b #clienteideal #gestaocomercial",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-17-carrossel-antes-de-ligar-descubra-4-coisas",
+      "tipo": "carrossel",
+      "agendado_para": "2026-12-17T13:00:00-03:00",
+      "legenda": "Antes de ligar, descubra 4 coisas ↓\n\n1. O que a empresa vende e pra quem.\n2. Quem decide o assunto que você resolve.\n3. O que mudou por lá: vaga, unidade nova, produto.\n4. Por onde a própria empresa pede pra ser contatada.\n\nSalva pra próxima ligação.\n\n#prospeccao #vendasb2b #prevendas #sdr",
+      "midias": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-17-reel-visualizou-e-nao-respondeu",
+      "tipo": "reel",
+      "agendado_para": "2026-12-17T19:30:00-03:00",
+      "legenda": "Visualizou e não respondeu? ↓\n\nNão mande “???” nem cobre. Espere dois dias e volte com algo novo:\n1. Um exemplo de empresa parecida.\n2. Uma data pra começar.\n3. O que mais destrava: uma pergunta de sim ou não.\n\nSalva pro próximo visto.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#followup #vendasb2b #whatsappbusiness #prospeccao",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-18-reel-nao-passa-da-recepcao",
+      "tipo": "reel",
+      "agendado_para": "2026-12-18T09:30:00-03:00",
+      "legenda": "Não passa da recepção? ↓\n\n“Quero falar com o responsável pelas compras” soa como propaganda. Mude:\n1. Cite o assunto.\n2. Diga o motivo em uma linha.\n3. O que mais muda o tom: peça ajuda.\n\n“Pode me ajudar? Quem cuida de [assunto] aí? É sobre [motivo].”\n\nSalva antes da próxima ligação.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#prospeccao #vendasb2b #cadencia #sdr",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-18-reel-prometeu-e-esqueceu",
+      "tipo": "reel",
+      "agendado_para": "2026-12-18T12:00:00-03:00",
+      "legenda": "Prometeu retornar e esqueceu? ↓\n\nAnote na hora:\n1. Quando chamar.\n2. Por onde.\n3. O que mais ajuda na volta: o que ficou combinado.\n\nPra quem compra, retorno esquecido é um aviso de como vai ser depois.\n\nQuer ver na sua rotina? Link na bio.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#followup #vendasb2b #gestaocomercial #crm",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-18-carrossel-quanto-vale-um-cliente-em-12-meses",
+      "tipo": "carrossel",
+      "agendado_para": "2026-12-18T20:30:00-03:00",
+      "legenda": "Quanto vale um cliente em 12 meses? ↓\n\nExemplo ilustrativo: R$ 800 por mês são R$ 9.600 no ano.\n\nFaça com os seus números:\n1. Quanto um cliente paga por mês.\n2. Vezes os meses que costuma ficar.\n3. Mais o que compra por fora.\n\nSalva e faz a sua conta.\n\n#indicadoresdevendas #vendasb2b #gestaocomercial #followup",
+      "midias": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-19-carrossel-do-contato-a-proposta-sem-planilha",
+      "tipo": "carrossel",
+      "agendado_para": "2026-12-19T08:00:00-03:00",
+      "legenda": "Do primeiro contato à proposta, sem planilha ↓\n\n1. A base: quem chamar.\n2. A mensagem: o que dizer.\n3. A resposta: quem voltou.\n4. A etapa: onde cada cliente está.\n\nQuer ver isso com a sua base? Link na bio.\n\nTelas com dados de demonstração.\n\n#gestaocomercial #vendasb2b #pipeline #automacaodevendas",
+      "midias": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-19-reel-por-que-voce-perdeu",
+      "tipo": "reel",
+      "agendado_para": "2026-12-19T13:30:00-03:00",
+      "legenda": "Você sabe por que perdeu vendas? ↓\n\nPegue as perdidas do ano e marque um motivo em cada:\n1. Preço (a pessoa disse por quê?).\n2. Prazo.\n3. Sumiu.\n4. O que mais dói: ninguém voltou a chamar.\n\nO motivo que mais se repete é o que mudar em janeiro.\n\nSalva e revisa.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#indicadoresdevendas #gestaocomercial #vendasb2b #pipeline",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-19-reel-proposta-antes-do-recesso",
+      "tipo": "reel",
+      "agendado_para": "2026-12-19T18:30:00-03:00",
+      "legenda": "Proposta esperando as festas passarem? ↓\n\nAntes do recesso, combine:\n1. A data da próxima conversa.\n2. Quem precisa participar.\n3. O que mais segura o negócio: o que falta pra decidir.\n\n“[Nome], antes do recesso: marcamos [data]? O que falta pra você decidir?”\n\nSalva e manda hoje.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#followup #vendasb2b #propostacomercial #negociacao",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-20-reel-mesmo-texto-pra-todos",
+      "tipo": "reel",
+      "agendado_para": "2026-12-20T07:30:00-03:00",
+      "legenda": "Manda o mesmo texto pra todo mundo? ↓\n\nAntes de enviar em volume:\n1. Separe por grupo e cite o problema daquele grupo.\n2. Use um exemplo do mesmo setor.\n3. O que mais protege o número: envie aos poucos e olhe a resposta.\n\nE sempre com opção de sair.\n\nSalva antes do próximo envio.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#whatsappbusiness #prospeccao #vendasb2b #automacaodevendas",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-20-carrossel-6-perguntas-antes-de-fechar-o-ano",
+      "tipo": "carrossel",
+      "agendado_para": "2026-12-20T12:30:00-03:00",
+      "legenda": "6 perguntas antes de fechar o ano ↓\n\n1. Qual nicho comprou mais?\n2. Qual canal trouxe mais conversa?\n3. Qual abordagem teve mais resposta?\n4. Em qual contato responderam?\n5. Em que etapa mais paramos?\n6. Quem ficou sem retorno?\n\nDepois escolha: uma coisa pra repetir, uma pra parar e uma pra testar.\n\n#indicadoresdevendas #gestaocomercial #vendasb2b #planejamento",
+      "midias": [
+        "01.jpg",
+        "02.jpg",
+        "03.jpg",
+        "04.jpg",
+        "05.jpg",
+        "06.jpg",
+        "07.jpg"
+      ],
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
+    },
+    {
+      "id": "2026-12-20-reel-semana-antes-do-natal",
+      "tipo": "reel",
+      "agendado_para": "2026-12-20T19:00:00-03:00",
+      "legenda": "Poucos dias até o Natal. Quem chamar primeiro? ↓\n\n1. Quem respondeu e espera você.\n2. Quem tem proposta aberta: marque a data.\n3. O que quase ninguém lembra: quem pediu pra falar em janeiro. Deixe o dia marcado.\n\nSalva e abre amanhã.\n\nNarração com voz de IA. Tela com dados de demonstração.\n\n#followup #gestaocomercial #vendasb2b #prospeccao",
+      "midias": [
+        "video.mp4"
+      ],
+      "capa": "capa.jpg",
+      "ia": true,
+      "instagram": {
+        "status": "pendente",
+        "tentativas": 0
+      }
     }
   ]
 }
