@@ -1962,8 +1962,12 @@
       "capa": "capa.jpg",
       "ia": true,
       "instagram": {
-        "status": "pendente",
-        "tentativas": 0
+        "status": "publicado",
+        "tentativas": 1,
+        "id_publicado": "18658163620050018",
+        "link": "https://www.instagram.com/reel/DhGBmqnB-05/",
+        "publicado_em": "2026-12-18T15:01:04.826Z",
+        "ultimo_erro": null
       }
     },
     {
