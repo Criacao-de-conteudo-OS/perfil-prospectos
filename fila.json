@@ -2187,8 +2187,12 @@
       "capa": "capa.jpg",
       "ia": true,
       "instagram": {
-        "status": "pendente",
-        "tentativas": 0
+        "status": "publicado",
+        "tentativas": 1,
+        "id_publicado": "18141349849822000",
+        "link": "https://www.instagram.com/reel/DhRE3VnhucS/",
+        "publicado_em": "2026-12-22T22:01:05.974Z",
+        "ultimo_erro": null
       }
     },
     {
