@@ -2290,8 +2290,12 @@
         "07.jpg"
       ],
       "instagram": {
-        "status": "pendente",
-        "tentativas": 0
+        "status": "publicado",
+        "tentativas": 1,
+        "id_publicado": "18234946972326937",
+        "link": "https://www.instagram.com/p/DhVnAFmieDp/",
+        "publicado_em": "2026-12-24T16:15:46.912Z",
+        "ultimo_erro": null
       }
     },
     {
